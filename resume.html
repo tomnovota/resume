@@ -1,0 +1,1837 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Tomáš Novotný · AI Engineer · CV & Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description"
+        content="Curriculum vitae and portfolio of Tomáš Novotný, AI Engineer specializing in applied ML, optimization, computer vision, and LLM applications." />
+    <meta name="author" content="Tomáš Novotný" />
+    <meta property="og:title" content="Tomáš Novotný · AI Engineer · CV & Portfolio" />
+    <meta property="og:description"
+        content="Applied ML and optimization engineer with experience in recommender systems, machine learning, optimization, computer vision, and robotics." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tomnovota.github.io/resume/" />
+    <meta property="og:image" content="https://tomnovota.github.io/resume/pic/profile.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Tomáš Novotný",
+            "jobTitle": "AI Engineer",
+            "email": "mailto:tomas.novotny.personal@gmail.com",
+            "telephone": "+420792342131",
+            "url": "https://tomnovota.github.io/resume/",
+            "alumniOf": "Czech Technical University",
+            "knowsAbout": [
+                "Machine Learning",
+                "Optimization",
+                "Computer Vision",
+                "Recommender Systems",
+                "Robotics"
+            ],
+            "sameAs": [
+                "https://github.com/tomnovota",
+                "https://www.linkedin.com/in/tomnovota/"
+            ]
+        }
+    </script>
+    <style>
+        :root {
+            color-scheme: light;
+            font-family: "Inter", system-ui, sans-serif;
+            line-height: 1.5;
+            --header-height: 0px;
+        }
+
+        body {
+            margin: 0;
+            background: #f5f7fa;
+            color: #1c1f26;
+        }
+
+        .page-wrapper {
+            min-height: 100vh;
+        }
+
+        header {
+            position: relative;
+            padding: 2.5rem clamp(1.5rem, 3vw, 3rem) 1.5rem;
+            background: linear-gradient(160deg, #3a7bd5, #00d2ff);
+            color: #fff;
+            box-shadow: 0 12px 24px rgba(15, 44, 71, .2);
+            display: grid;
+            grid-template-columns: auto minmax(0, 1fr);
+            gap: 2rem;
+            align-items: center;
+        }
+
+        @media (min-width: 961px) {
+            header {
+                position: sticky;
+                top: 0;
+                z-index: 10;
+            }
+        }
+
+        header h1 {
+            margin: 0 0 .4rem;
+            font-size: 2.5rem;
+        }
+
+        header .tagline {
+            font-weight: 500;
+            max-width: 48rem;
+        }
+
+        header .tech-stack {
+            margin: .4rem 0 0;
+            font-weight: 600;
+            opacity: .92;
+            max-width: 48rem;
+        }
+
+        .header-content {
+            max-width: 48rem;
+        }
+
+        .lang-switcher {
+            /* temporarily hidden until translations are corrected */
+            display: none;
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            gap: .4rem;
+            z-index: 20;
+        }
+
+        .lang-switcher button {
+            background: rgba(255, 255, 255, .92);
+            color: #1c3a6a;
+            border: 1px solid rgba(28, 58, 106, .25);
+            border-radius: 999px;
+            padding: .32rem .7rem;
+            font-size: .82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform .12s ease, box-shadow .12s ease;
+        }
+
+        .lang-switcher button:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 14px rgba(15, 44, 71, .22);
+        }
+
+        .lang-switcher button.active {
+            background: #fff;
+            box-shadow: 0 0 0 2px rgba(255, 255, 255, .45) inset;
+        }
+
+        .header-actions {
+            margin-top: 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: .75rem;
+        }
+
+        .download-btn {
+            background: linear-gradient(135deg, #ffffff, #dce9ff);
+            color: #1c3a6a;
+            border: 1px solid rgba(28, 58, 106, .2);
+            border-radius: 12px;
+            padding: .6rem 1.2rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform .15s ease, box-shadow .15s ease;
+            box-shadow: 0 10px 20px rgba(15, 44, 71, .16);
+        }
+
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 24px rgba(15, 44, 71, .22);
+        }
+
+        .profile-photo {
+            width: clamp(120px, 18vw, 180px);
+            aspect-ratio: 1;
+            border-radius: 20px;
+            object-fit: cover;
+            border: 3px solid rgba(255, 255, 255, .6);
+            box-shadow: 0 12px 24px rgba(12, 34, 56, .25);
+            justify-self: start;
+            order: -1;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: max-content minmax(0, 1fr) minmax(16rem, 20rem);
+            gap: 2rem;
+            padding: 2rem clamp(1.5rem, 2vw, 3rem);
+            align-items: start;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sticky-panel {
+            position: sticky;
+            top: calc(var(--header-height) + 1.5rem);
+            align-self: start;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            max-height: calc(100vh - (var(--header-height) + 2rem));
+            overflow: auto;
+            padding-right: .25rem;
+            overscroll-behavior: contain;
+        }
+
+        .sticky-panel section {
+            margin-bottom: 0;
+        }
+
+        nav {
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 14px 32px rgba(15, 44, 71, .1);
+            padding: 1rem 1.25rem;
+            position: sticky;
+            top: calc(var(--header-height) + 1.5rem);
+            align-self: start;
+            max-height: calc(100vh - 3rem);
+            overflow: auto;
+            z-index: 5;
+            width: max-content;
+        }
+
+        nav a {
+            display: block;
+            padding: .35rem .75rem;
+            color: inherit;
+            font-weight: 600;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        nav a.active {
+            background: rgba(58, 123, 213, .16);
+            color: #295694;
+            border-radius: 10px;
+        }
+
+        section {
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 18px 42px rgba(15, 44, 71, .1);
+            padding: 2rem;
+            margin-bottom: 2.5rem;
+            scroll-margin-top: calc(var(--header-height) + 2rem);
+            position: relative;
+            overflow: visible;
+        }
+
+        #ai-skills {
+            padding: 1.1rem 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        section:not(:last-of-type)::after {
+            content: "";
+            position: absolute;
+            left: 2rem;
+            right: 2rem;
+            bottom: -1.5rem;
+            height: 2px;
+            background: linear-gradient(90deg, rgba(58, 123, 213, 0), rgba(58, 123, 213, .35), rgba(58, 123, 213, 0));
+            pointer-events: none;
+        }
+
+        h2 {
+            margin-top: 0;
+            font-size: 1.5rem;
+        }
+
+        section.collapsible details {
+            margin: 0;
+        }
+
+        section.collapsible summary {
+            font-size: 1.5rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin: 0;
+        }
+
+        section.collapsible summary:focus {
+            outline: 2px solid rgba(58, 123, 213, .4);
+            border-radius: 10px;
+        }
+
+        section.collapsible details[open] summary {
+            margin-bottom: 1rem;
+        }
+
+        section.collapsible details[open] .collapsible-content {
+            margin-top: .25rem;
+        }
+
+        .item {
+            display: grid;
+            gap: .25rem;
+            margin-bottom: 1rem;
+            border-left: 3px solid #3a7bd5;
+            padding-left: 1rem;
+        }
+
+        .item:last-child {
+            margin-bottom: 0;
+        }
+
+        .meta {
+            font-size: .9rem;
+            color: #586174;
+            text-transform: uppercase;
+            letter-spacing: .04em;
+        }
+
+        .item-stack {
+            font-size: .8rem;
+            color: #586174;
+            line-height: 1.4;
+        }
+
+        .item-stack strong {
+            color: #295694;
+            font-weight: 600;
+        }
+
+        .job-projects {
+            margin: .25rem 0 .25rem 1.1rem;
+            padding: 0;
+            display: grid;
+            gap: .15rem;
+        }
+
+        .ai-parts {
+            margin: 0;
+            display: grid;
+            gap: .3rem;
+        }
+
+        .ai-part {
+            margin: 0;
+        }
+
+        .ai-part strong {
+            color: #295694;
+        }
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .4rem;
+            margin-top: .75rem;
+        }
+
+        .chip {
+            background: rgba(58, 123, 213, .12);
+            color: #295694;
+            font-size: .85rem;
+            padding: .25rem .75rem;
+            border-radius: 999px;
+        }
+
+        .activity-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .5rem;
+            font-weight: 600;
+            align-items: center;
+        }
+
+        .activity-list .activity {
+            white-space: nowrap;
+        }
+
+        .activity-list .separator {
+            color: #3a7bd5;
+            font-weight: 700;
+        }
+
+        details {
+            margin-bottom: 1rem;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .online-resume {
+            display: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: .9rem;
+            color: #6b768b;
+        }
+
+        @media print {
+            :root {
+                color-scheme: light;
+                --header-height: 0px;
+            }
+
+            @page {
+                size: A4 portrait;
+                margin: 8mm 10mm;
+            }
+
+            body {
+                background: #fff;
+                color: #1c1f26;
+                font-size: 9pt;
+                line-height: 1.3;
+            }
+
+            /* ── Modern header with accent bar ── */
+            header {
+                background: none;
+                color: #1c1f26;
+                position: static;
+                box-shadow: none;
+                display: flex;
+                align-items: center;
+                gap: .6rem;
+                padding: 0 0 .35rem;
+                border-bottom: 2px solid #3a7bd5;
+            }
+
+            header .header-content {
+                max-width: none;
+                padding-right: .5rem;
+            }
+
+            header h1 {
+                margin: 0;
+                font-size: 15pt;
+                line-height: 1.05;
+                color: #3a7bd5;
+            }
+
+            header .tagline {
+                font-size: 8pt;
+                line-height: 1.25;
+                margin: .15rem 0 0;
+                color: #444;
+            }
+
+            header p {
+                font-size: 7.5pt;
+                margin: .15rem 0;
+                color: #586174;
+            }
+
+            .profile-photo {
+                width: 68px;
+                aspect-ratio: 1;
+                border-radius: 10px;
+                object-fit: cover;
+                border: 2px solid #3a7bd5;
+                box-shadow: none;
+                margin-left: auto;
+                order: 2;
+            }
+
+            /* hide interactive parts */
+            nav,
+            .lang-switcher,
+            .download-btn,
+            footer,
+            .header-actions {
+                display: none !important;
+            }
+
+            /* Hide less-relevant sections in print/PDF export */
+            section#volunteering,
+            section#teaching,
+            section#other-work,
+            section#hobbies {
+                display: none !important;
+            }
+
+            /* Single column flow for print */
+            main {
+                display: block;
+                padding: 0;
+            }
+
+            .content {
+                display: block;
+            }
+
+            .sticky-panel {
+                display: block;
+                position: static;
+                top: auto;
+                margin-top: .4rem;
+                max-height: none;
+                overflow: visible;
+                padding-right: 0;
+                overscroll-behavior: auto;
+            }
+
+            /* ── Sections with subtle accent ── */
+            section {
+                background: none;
+                border-radius: 0;
+                box-shadow: none;
+                padding: .1rem 0;
+                margin: 0 0 .28rem;
+                scroll-margin-top: 0;
+            }
+
+            #ai-skills {
+                padding: .1rem 0;
+                margin: 0 0 .28rem;
+            }
+
+            /* Page 1 holds summary, skills and the full Professional Experience */
+            #projects {
+                break-before: page;
+                page-break-before: always;
+            }
+
+            /* Compact skills panel so Professional Experience fits on page 1 */
+            #skills {
+                padding: 0;
+                margin: 0 0 .5rem;
+            }
+
+            #skills h2 {
+                font-size: 9.8pt;
+                margin: 0 0 .12rem;
+                padding-bottom: .06rem;
+            }
+
+            #skills .chips {
+                gap: .18rem;
+                margin-top: .2rem;
+            }
+
+            #skills .chip {
+                font-size: 7.3pt;
+                padding: .1rem .4rem;
+            }
+
+            #skills details {
+                margin: .14rem 0;
+            }
+
+            #skills details[style] {
+                margin-top: .15rem !important;
+            }
+
+            #skills summary {
+                font-size: 8.3pt;
+            }
+
+            #skills p {
+                font-size: 8.1pt;
+                line-height: 1.3;
+                margin: .1rem 0;
+            }
+
+            section::after {
+                display: none !important;
+            }
+
+            /* ── Section headings with colour and underline ── */
+            h2 {
+                margin: 0 0 .18rem;
+                font-size: 10.5pt;
+                color: #3a7bd5;
+                border-bottom: 1.5px solid rgba(58, 123, 213, .25);
+                padding-bottom: .1rem;
+            }
+
+            h3 {
+                margin: .35rem 0 .15rem;
+                font-size: 9.5pt;
+                color: #3a7bd5;
+            }
+
+            /* ── Items with blue accent border ── */
+            .item {
+                margin-bottom: .28rem;
+                border-left: 2.5px solid #3a7bd5;
+                padding-left: .55rem;
+                gap: .1rem;
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+
+            .item strong {
+                font-size: 9.1pt;
+                color: #1c1f26;
+            }
+
+            .meta {
+                font-size: 7.5pt;
+                color: #586174;
+                letter-spacing: .03em;
+            }
+
+            .item-stack {
+                font-size: 7.5pt;
+                color: #586174;
+                line-height: 1.3;
+            }
+
+            .job-projects {
+                margin: .12rem 0 .12rem .85rem;
+                padding: 0;
+                display: grid;
+                gap: .1rem;
+                font-size: 8.5pt;
+            }
+
+            .job-projects li {
+                line-height: 1.35;
+            }
+
+            #experience span {
+                font-size: 8.3pt;
+                line-height: 1.32;
+            }
+
+            /* Extra breathing room where the CV is read first */
+            #experience .item {
+                margin-bottom: .45rem;
+                gap: .12rem;
+            }
+
+            #experience .meta {
+                font-size: 8.1pt;
+            }
+
+            #experience .item strong {
+                font-size: 10.2pt;
+            }
+
+            #experience .job-projects {
+                font-size: 9.2pt;
+                gap: .14rem;
+            }
+
+            #experience .item>span {
+                font-size: 9.1pt;
+                line-height: 1.4;
+            }
+
+            #experience .item-stack {
+                font-size: 8.1pt;
+                line-height: 1.4;
+            }
+
+            #projects .item {
+                margin-bottom: .22rem;
+                gap: .12rem;
+            }
+
+            #projects .item strong {
+                font-size: 9.1pt;
+            }
+
+            #projects .item>span {
+                font-size: 8.1pt;
+                line-height: 1.32;
+            }
+
+            /* Secondary sections stay compact to protect the two-page budget */
+            #education .item,
+            #publications .item,
+            #honors .item {
+                margin-bottom: .12rem;
+            }
+
+            #education .item span {
+                font-size: 8.2pt;
+                line-height: 1.3;
+            }
+
+            #education h3[style] {
+                margin: .25rem 0 .2rem !important;
+                font-size: 9.5pt !important;
+            }
+
+            #education .chips {
+                gap: .15rem;
+                margin-top: .4rem;
+            }
+
+            #education .chip {
+                font-size: 6.9pt;
+                padding: .1rem .35rem;
+            }
+
+            #publications .item strong {
+                font-size: 8.5pt;
+                line-height: 1.22;
+            }
+
+            #publications .item a {
+                font-size: 7.4pt;
+            }
+
+            #honors .item strong {
+                font-size: 8.7pt;
+            }
+
+            #honors .meta {
+                font-size: 7pt;
+            }
+
+            .ai-parts {
+                margin: 0;
+                display: grid;
+                gap: .1rem;
+            }
+
+            .ai-part {
+                margin: 0;
+                font-size: 7.7pt;
+                line-height: 1.25;
+            }
+
+            /* ── Chips with subtle fill ── */
+            .chips {
+                gap: .2rem;
+            }
+
+            .chip {
+                font-size: 7.5pt;
+                padding: .12rem .4rem;
+                background: rgba(58, 123, 213, .08);
+                color: #295694;
+                border: .5px solid rgba(58, 123, 213, .2);
+                border-radius: 999px;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            details {
+                margin-bottom: .3rem;
+            }
+
+            summary {
+                font-size: 11pt;
+                font-weight: 700;
+                color: #3a7bd5;
+            }
+
+            /* ── Links: blue and underlined ── */
+            a {
+                color: #295694;
+                text-decoration: none;
+            }
+
+            section a[href^="http"],
+            section a[href^="https"] {
+                text-decoration: underline;
+                text-decoration-color: rgba(58, 123, 213, .4);
+                text-underline-offset: 2px;
+                color: #295694;
+            }
+
+            header a {
+                color: #3a7bd5 !important;
+                text-decoration: underline !important;
+                text-decoration-color: rgba(58, 123, 213, .4) !important;
+            }
+
+            .online-resume {
+                display: block;
+                margin: .3rem 0 0;
+                font-size: 8.5pt;
+                color: #3a7bd5;
+                font-weight: 600;
+            }
+
+            .online-resume a {
+                color: #295694 !important;
+                text-decoration: underline !important;
+                text-decoration-color: rgba(58, 123, 213, .5) !important;
+            }
+
+            .item+.item {
+                margin-top: .1rem;
+            }
+
+            /* ── Activity list print styling ── */
+            .activity-list .separator {
+                color: #3a7bd5;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .content,
+            .sticky-panel {
+                widows: 2;
+                orphans: 2;
+            }
+        }
+
+        @media screen and (max-width: 960px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                position: static;
+                width: 100%;
+                max-width: none;
+                box-sizing: border-box;
+                display: flex;
+                flex-wrap: wrap;
+                gap: .25rem;
+            }
+
+            nav a {
+                white-space: normal;
+                display: inline-block;
+            }
+
+            .sticky-panel {
+                position: static;
+                top: auto;
+                margin-top: 1.5rem;
+                grid-row: auto;
+                max-height: none;
+                overflow: visible;
+                padding-right: 0;
+                overscroll-behavior: auto;
+            }
+
+            header {
+                grid-template-columns: 1fr;
+                text-align: center;
+                padding: 1.75rem clamp(1rem, 4vw, 2rem) 1.25rem;
+            }
+
+            header h1 {
+                font-size: clamp(1.9rem, 6vw, 2.3rem);
+            }
+
+            .header-content {
+                justify-self: center;
+                margin: 0 auto;
+            }
+
+            .header-actions {
+                justify-content: center;
+            }
+
+            .lang-switcher {
+                position: static;
+                justify-content: center;
+                margin-bottom: .5rem;
+            }
+
+            .profile-photo {
+                justify-self: center;
+                margin: 1.5rem auto 0;
+                width: clamp(100px, 40vw, 140px);
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            header {
+                padding: 1.1rem clamp(.85rem, 6vw, 1.4rem) .9rem;
+                gap: 1rem;
+            }
+
+            header h1 {
+                font-size: clamp(1.6rem, 7vw, 2rem);
+            }
+
+            header .tagline {
+                font-size: .95rem;
+            }
+
+            header p {
+                margin: .4rem 0;
+            }
+
+            .header-actions {
+                margin-top: .5rem;
+            }
+
+            .profile-photo {
+                width: clamp(80px, 32vw, 110px);
+                margin-top: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <header>
+            <nav class="lang-switcher" aria-label="Language">
+                <button type="button" data-lang="en" class="active">EN</button>
+                <button type="button" data-lang="de">DE</button>
+                <button type="button" data-lang="cs">CS</button>
+                <button type="button" data-lang="zh">中文</button>
+            </nav>
+            <div class="header-content">
+                <h1>Tomáš Novotný</h1>
+                <p class="tagline">Applied ML and optimization engineer specializing in LLM systems, combinatorial
+                    optimization, and recommender systems. Experienced in taking machine learning solutions from
+                    mathematical formulation to production APIs and full-stack applications.</p>
+                <p class="online-resume" data-i18n-html="online-resume">Full interactive CV: <a
+                        href="https://tomnovota.github.io/resume/">tomnovota.github.io/resume</a></p>
+                <p>
+                    <a href="mailto:tomas.novotny.personal@gmail.com"
+                        style="color:#fff;">tomas.novotny.personal@gmail.com</a> ·
+                    <a href="tel:+420792342131" style="color:#fff;">(+420) 792 342 131</a> ·
+                    <a href="https://www.linkedin.com/in/tomnovota/" style="color:#fff;">LinkedIn</a> ·
+                    <a href="https://github.com/tomnovota/resume" style="color:#fff;">GitHub</a>
+                </p>
+                <div class="header-actions">
+                    <button type="button" class="download-btn" id="download-pdf" data-i18n="download-pdf-btn">Download
+                        printable PDF</button>
+                </div>
+            </div>
+            <img class="profile-photo" src="pic/profile.jpg" alt="Profile picture of Tomáš Novotný" />
+        </header>
+
+        <main>
+            <nav data-auto-nav></nav>
+
+            <div class="content">
+                <section id="experience">
+                    <h2 data-i18n="exp-heading">Professional Experience</h2>
+                    <div class="item">
+                        <div class="meta">Oct 2024 – Dec 2025 · Prague</div>
+                        <strong data-i18n="job-ai-detem">LLM Engineer &amp; Full-Stack Developer, AI dětem</strong>
+                        <ol class="job-projects">
+                            <li><strong>Interactive student chatbot</strong> — engineered and evaluated system prompts,
+                                improving response quality, pedagogical safety, and reliability.</li>
+                            <li><strong>Questionnaire &amp; data-collection web app</strong> — built a production web
+                                application with PostgreSQL backend for managing school surveys and data-collection
+                                pipelines.</li>
+                            <li><strong>Worksheet digitization &amp; auto-correction tool</strong> — developed an
+                                automated pipeline that digitizes and auto-evaluates handwritten/printed student
+                                worksheets using OCR and LLMs.</li>
+                        </ol>
+                        <span>Project coordination: acted as technical project lead — directly managed client
+                            requirements end-to-end, architected deliverables, and deployed solutions to
+                            production.</span>
+                        <div class="item-stack"><strong>Stack:</strong> Python · FastAPI · PostgreSQL · LLM APIs
+                            (OpenAI) · Docker &nbsp;·&nbsp; <strong>Skills:</strong> prompt engineering · LLM
+                            application architecture · client leadership · full-stack delivery</div>
+                    </div>
+                    <div class="item">
+                        <div class="meta">Jul 2024 – Jun 2025 · Prague</div>
+                        <strong data-i18n="job-blindspot">AI Developer, Blindspot Solutions</strong>
+                        <span data-i18n="blindspot-1">Formulated and implemented combinatorial optimization algorithms
+                            in Kotlin to solve high-dimensional manufacturing scheduling and resource-allocation
+                            constraints.</span>
+                        <span data-i18n="blindspot-2">Collaborated directly with client domain experts in an agile
+                            cross-functional team to model real-world business constraints and resolve data pipeline
+                            inconsistencies.</span>
+                        <div class="item-stack"><strong>Stack:</strong> Kotlin · AWS · Git · CI/CD &nbsp;·&nbsp;
+                            <strong>Skills:</strong> combinatorial optimization · constraint satisfaction ·
+                            manufacturing scheduling · client collaboration
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="meta">Jun 2025 · Prague</div>
+                        <strong data-i18n="job-ecom">AI Consultant &amp; Workshop Instructor, ECOM s.r.o.</strong>
+                        <span data-i18n="ecom-1">Designed and delivered hands-on generative AI and LLM upskilling
+                            workshops for corporate staff, focusing on practical workflow automation and prompt
+                            engineering.</span>
+                        <div class="item-stack"><strong>Stack:</strong> Generative AI tools · LLM APIs &nbsp;·&nbsp;
+                            <strong>Skills:</strong> AI training · workshop facilitation · technology adoption
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="meta">Apr 2025 – Jun 2025 · Prague</div>
+                        <strong data-i18n="job-heli">Computer Vision Consultant, Heli Food Fresh a.s.</strong>
+                        <span data-i18n="heli-1">Analyzed industrial food-production visual quality inspection
+                            bottlenecks, evaluated automated optical inspection feasibility, and authored a
+                            vendor-neutral technical solution specification.</span>
+                        <div class="item-stack"><strong>Stack:</strong> Computer Vision Specification · Optical
+                            Inspection Systems &nbsp;·&nbsp; <strong>Skills:</strong> technical feasibility study ·
+                            system architecture · client consulting</div>
+                    </div>
+                    <div class="item">
+                        <div class="meta">Oct 2022 – Jun 2023 · České Budějovice</div>
+                        <strong data-i18n="job-bosch">AI Intern, Bosch</strong>
+                        <span data-i18n="bosch-1">Developed internal desktop GUI tooling in Python to support factory
+                            line operators with automated visual quality inspection workflows.</span>
+                        <span data-i18n="bosch-2">Maintained and improved deep learning transfer-learning training
+                            scripts for manufacturing defect classification.</span>
+                        <div class="item-stack"><strong>Stack:</strong> Python · PyTorch · OpenCV · GUI Development
+                            &nbsp;·&nbsp; <strong>Skills:</strong> transfer learning · computer vision tooling ·
+                            manufacturing AI</div>
+                    </div>
+                </section>
+
+                <section id="projects">
+                    <h2 data-i18n="projects-heading">Projects Portfolio</h2>
+                    <p style="margin-top:0;" data-i18n-html="projects-note">Full collection on
+                        <a href="https://github.com/tomnovota/resume/tree/main/portfolio">GitHub</a>.
+                    </p>
+                    <div class="item">
+                        <div>
+                            <strong><a
+                                    href="https://github.com/tomnovota/resume/blob/main/portfolio/machine%20learning%20projects/language-companion/report.md">Language
+                                    Companion App</a></strong>
+                            ·
+                            <a href="https://src-tan-omega-63.vercel.app/">Live Web App</a>
+                            ·
+                            <a href="https://tomnovota.github.io/resume/video/language-companion-demo.mp4">Demo Video
+                                (3:16)</a>
+                        </div>
+                        <span data-i18n="proj-lang-app-desc">Mobile-first AI companion that translates real-life
+                            situations and converts encounters into personalized spaced practice. Features autonomous
+                            lesson planning agent, dynamic prompt caching, strict schema validation, and speech/vision
+                            multimodal inputs.</span>
+                        <div class="item-stack"><strong>Stack:</strong> Next.js 14 · TypeScript · Python · Vercel
+                            · Supabase (PostgreSQL) · OpenAI API &nbsp;·&nbsp; <strong>Skills:</strong> LLM agents ·
+                            prompt engineering · RAG &amp; embeddings · full-stack architecture</div>
+                    </div>
+                    <div class="item">
+                        <strong><a
+                                href="https://tomnovota.github.io/resume/portfolio/machine%20learning%20projects/pml%20-%20paper.pdf">Sparse
+                                Embedding Compression for Recommender Systems</a></strong>
+                        <span data-i18n="proj-pml">Empirical evaluation of TopK and Gated TopK sparsification within the
+                            CompresSAE autoencoder framework for memory-efficient recommender embeddings.</span>
+                        <div class="item-stack"><strong>Stack:</strong> Python · PyTorch · CompresSAE · RecSys
+                            Benchmarks &nbsp;·&nbsp; <strong>Skills:</strong> recommender systems · sparse autoencoders
+                            · neural embedding compression</div>
+                    </div>
+                    <div class="item">
+                        <strong><a
+                                href="https://tomnovota.github.io/resume/portfolio/machine%20learning%20projects/mvi%20-%20paper.pdf">Age-Appropriateness
+                                Classification of Czech Texts</a></strong>
+                        <span data-i18n="proj-mvi">Fine-tuned a pretrained Czech RoBERTa language model on the Czech
+                            National Corpus to accurately classify text complexity and age-appropriateness for
+                            students.</span>
+                        <div class="item-stack"><strong>Stack:</strong> Python · Hugging Face (Transformers) · PyTorch
+                            &nbsp;·&nbsp; <strong>Skills:</strong> NLP · transformer fine-tuning · text classification ·
+                            evaluation</div>
+                    </div>
+                    <div class="item">
+                        <strong><a
+                                href="https://tomnovota.github.io/resume/portfolio/machine%20learning%20projects/mlp%20-%20project.html">Predicting
+                                Population Changes in Czech Municipalities</a></strong>
+                        <span data-i18n="proj-mlp">End-to-end CRISP-DM demographic forecasting engine utilizing 50 years
+                            of municipal data. Implemented demographic continuity reconstruction and gradient-boosted
+                            trees.</span>
+                        <div class="item-stack"><strong>Stack:</strong> Python · XGBoost · scikit-learn · pandas · NumPy
+                            &nbsp;·&nbsp; <strong>Skills:</strong> CRISP-DM · demographic forecasting · feature
+                            engineering · missing data imputation</div>
+                    </div>
+                    <div class="item">
+                        <strong><a
+                                href="https://tomnovota.github.io/resume/portfolio/machine%20learning%20projects/scr%20-%20project.html">Time
+                                Series Analysis of Tourist Accommodation Occupancy in Czechia</a></strong>
+                        <span data-i18n="proj-scr">Statistical time-series decomposition, stationarity diagnostics, and
+                            out-of-sample forecasting using SARIMA and ETS models to forecast seasonal accommodation
+                            occupancy.</span>
+                        <div class="item-stack"><strong>Stack:</strong> Python · statsmodels · pandas · Matplotlib
+                            &nbsp;·&nbsp; <strong>Skills:</strong> SARIMA / ETS modeling · seasonal decomposition ·
+                            time-series validation</div>
+                    </div>
+                    <!-- Hidden: robot project is not publishable yet.
+                    <div class="item">
+                        <strong>Probabilistic World Models in Robotics</strong>
+                        <span data-i18n="proj-world-models-desc">Research on probabilistic world models for robotics —
+                            description to be added.</span>
+                    </div>
+                    -->
+                </section>
+
+                <section id="education">
+                    <h2 data-i18n="edu-heading">Education</h2>
+                    <div class="item">
+                        <div class="meta">Jun 2024 – (Expected) Jun 2027 · Prague</div>
+                        <strong>Master of Science, Knowledge Engineering</strong>
+                        <span>Czech Technical University, Faculty of Information Technology</span>
+                    </div>
+                    <div class="item">
+                        <div class="meta">Sep 2026 – Dec 2026 · Taipei</div>
+                        <strong data-i18n="edu-exchange">Exchange Semester</strong>
+                        <span>National Taiwan University, Graduate Institute of Computer Science</span>
+                    </div>
+                    <div class="item">
+                        <div class="meta">Sep 2021 – Jun 2024 · Prague</div>
+                        <strong>Bachelor of Science, Artificial Intelligence</strong>
+                        <span>Czech Technical University, Faculty of Information Technology</span>
+                    </div>
+
+                    <h3 style="margin: 1.25rem 0 .5rem; font-size: 1.1rem; color: #3a7bd5;"
+                        data-i18n="coursework-heading">Notable Extra Coursework
+                    </h3>
+                    <div class="chips">
+                        <span class="chip"> Human-AI Interaction and
+                            Collaboration <span style="opacity:.6;font-weight:400;">(National Taiwan
+                                University)</span></span>
+                        <a class="chip" href="https://bilakniha.cvut.cz/en/predmet7600706.html"
+                            style="text-decoration:none;">Machine Learning in Practice</a>
+                        <a class="chip" href="https://bilakniha.cvut.cz/en/predmet7580806.html"
+                            style="text-decoration:none;">Personalized Machine Learning</a>
+                        <a class="chip" href="https://bilakniha.cvut.cz/en/predmet6445506.html"
+                            style="text-decoration:none;">Enterprise Data Warehouses</a>
+                        <a class="chip" href="https://courses.fit.cvut.cz/BI-ORL/index.html"
+                            style="text-decoration:none;">Operations Research</a>
+                        <a class="chip" href="https://bilakniha.cvut.cz/en/predmet6703906.html"
+                            style="text-decoration:none;">Machine Vision &amp; Image Processing</a>
+                        <a class="chip" href="https://bilakniha.cvut.cz/en/predmet6071806.html"
+                            style="text-decoration:none;">Efficient Programming in C++</a>
+                        <span class="chip"> Robot Perception and Learning <span
+                                style="opacity:.6;font-weight:400;">(National Taiwan
+                                University)</span></span>
+                        <a class="chip" href="https://cw.fel.cvut.cz/wiki/courses/uir/lectures/start"
+                            style="text-decoration:none;">AI in Robotics <span style="opacity:.6;font-weight:400;">(CTU
+                                FEL)</span></a>
+                    </div>
+                </section>
+
+                <section id="ai-skills">
+                    <h2 data-i18n="skills-llm">AI Tools &amp; LLMs</h2>
+                    <div class="ai-parts">
+                        <p class="ai-part"><strong data-i18n="skills-llm-tools-label">AI Tools:</strong>
+                            <span data-i18n="skills-llm-desc">Proficient with Perplexity for AI-assisted web search, AI
+                                chatbots, GitHub Copilot, and Claude Code in VS Code.</span>
+                        </p>
+                        <p class="ai-part"><strong data-i18n="skills-llm-api-label">OpenAI API Integration:</strong>
+                            <span data-i18n="skills-llm-api">Calling OpenAI APIs to add LLM capabilities to
+                                applications.</span>
+                        </p>
+                        <p class="ai-part"><strong data-i18n="skills-llm-rag-label">Context Engineering &amp;
+                                RAG:</strong>
+                            <span data-i18n="skills-llm-dev">Building context-engineering and retrieval-augmented
+                                generation (RAG) workflows.</span>
+                        </p>
+                    </div>
+                </section>
+
+                <section id="publications">
+                    <h2 data-i18n="pub-heading">Publications</h2>
+                    <div class="item">
+                        <strong>Kernel Estimates of Pedestrian Density Applied in Simulation of Recreational Pedestrian
+                            Movement</strong>
+                        <a href="https://doi.org/10.1007/978-3-031-85703-4_23">doi:10.1007/978-3-031-85703-4_23</a>
+                    </div>
+                    <div class="item">
+                        <div class="meta">Not yet published</div>
+                        <strong data-i18n="thesis-title">Master's Thesis</strong>
+                        <span data-i18n="thesis-desc">Linear recommender model for a multi-behavior dataset.</span>
+                    </div>
+                </section>
+
+                <section id="self-development">
+                    <h2 data-i18n="dev-heading">Self-Development</h2>
+                    <div class="activity-list">
+                        <span class="activity">prg.ai Minor</span>
+                        <span class="separator" aria-hidden="true">&bull;</span>
+                        <span class="activity">MSD Meetups</span>
+                        <span class="separator" aria-hidden="true">&bull;</span>
+                        <span class="activity">Synapse 2025 Conference</span>
+                        <span class="separator" aria-hidden="true">&bull;</span>
+                        <span class="activity">PPAM 2024 Conference</span>
+                        <span class="separator" aria-hidden="true">&bull;</span>
+                        <span class="activity">SVOČ 2024 Competition</span>
+                    </div>
+                </section>
+
+                <section id="honors">
+                    <h2 data-i18n="honors-heading">Honors & Awards</h2>
+                    <div class="item">
+                        <div class="meta">2024</div>
+                        <strong>Research Summer Award</strong>
+                        <span>Faculty of Information Technology, CTU</span>
+                        <span data-i18n="honors-1">Recognized for publishing peer-reviewed research.</span>
+                    </div>
+                </section>
+
+                <section id="hobbies">
+                    <h2 data-i18n="hobbies-heading">Hobbies</h2>
+                    <p data-i18n="hobbies-1">Team sports · Traveling · Cuban Salsa · Piano</p>
+                </section>
+
+                <section id="other-work" class="collapsible" data-nav-title="Other Work Experience">
+                    <details>
+                        <summary data-i18n="other-heading">Other Work Experience</summary>
+                        <div class="collapsible-content">
+                            <div class="item">
+                                <div class="meta">Dec 2021 – Sep 2022 · Prague</div>
+                                <strong data-i18n="other-it-tech">IT Technician, SP-IT Limited</strong>
+                                <span data-i18n="other-it-tech-desc">Diagnosed hardware/software issues, performed
+                                    repairs, prophylaxis, and network maintenance.</span>
+                            </div>
+                            <div class="item">
+                                <div class="meta">Apr 2018 – Feb 2021 · České Budějovice</div>
+                                <strong data-i18n="other-support">Technical Support Operator, Starnet</strong>
+                                <span data-i18n="other-support-desc">Resolved customer connectivity issues, diagnosed
+                                    network faults, and coordinated technical escalations.</span>
+                            </div>
+                            <div class="item">
+                                <div class="meta">2017 – 2021 · South Bohemia</div>
+                                <strong>Early Seasonal &amp; Student Work</strong>
+                                <span>Self-funded undergraduate studies through various logistics and service roles
+                                    (Česká pošta parcel delivery, Prorozvoz, Achilles manufacturing).</span>
+                            </div>
+                        </div>
+                    </details>
+                </section>
+
+                <section id="teaching" class="collapsible" data-nav-title="Teaching Experience">
+                    <details>
+                        <summary data-i18n="teach-heading">Teaching Experience</summary>
+                        <div class="collapsible-content">
+                            <div class="item">
+                                <div class="meta">Sep 2025 – Jun 2026 · Prague</div>
+                                <strong data-i18n="teach-teacher">Teacher of Informatics, ZŠ Hovorčovická 11</strong>
+                                <span data-i18n="teach-teacher-desc">Led 17 classes for students aged 9–15.</span>
+                            </div>
+                            <div class="item">
+                                <div class="meta">Sep 2022 – Dec 2023 · Prague</div>
+                                <strong data-i18n="teach-tutor-populo">Math Tutor, Populo</strong>
+                                <span data-i18n="teach-tutor-populo-desc">Guided 7 students (ages 12–20) through
+                                    mathematics topics.</span>
+                            </div>
+                            <div class="item">
+                                <div class="meta">Dec 2020 – Jun 2021 · České Budějovice</div>
+                                <strong data-i18n="teach-tutor-private">Math Tutor, Private Tutoring</strong>
+                                <span data-i18n="teach-tutor-private-desc">Supported 4 students preparing for exams and
+                                    competitions.</span>
+                            </div>
+                            <div class="item">
+                                <div class="meta">Sep 2020 · České Budějovice</div>
+                                <strong data-i18n="teach-volunteer">Volunteer Math Tutor</strong>
+                                <span data-i18n="teach-volunteer-desc">Created tailored learning plans for a 15-year-old
+                                    student with autism and
+                                    ADHD.</span>
+                            </div>
+                        </div>
+                    </details>
+                </section>
+
+                <section id="volunteering" class="collapsible" data-nav-title="Volunteering">
+                    <details>
+                        <summary data-i18n="vol-heading">Volunteering</summary>
+                        <div class="collapsible-content">
+                            <div class="item">
+                                <div class="meta">Feb 2020 · Karlovy Vary</div><strong
+                                    data-i18n="vol-caregiver">Caregiver, Coronavirus Unit,
+                                    KKN</strong>
+                            </div>
+                            <div class="item">
+                                <div class="meta">Feb 2020 – Aug 2020 · Týn nad Vltavou</div><strong
+                                    data-i18n="vol-website">Website Consultant,
+                                    Municipal
+                                    Office</strong>
+                            </div>
+                            <div class="item">
+                                <div class="meta">2018 – 2021 · Prague</div><strong data-i18n="vol-minecraft">Minecraft
+                                    Cup Organiser,
+                                    Microsoft</strong>
+                            </div>
+                        </div>
+                    </details>
+                </section>
+
+
+
+            </div>
+
+            <aside class="sticky-panel">
+                <section id="skills">
+                    <h2 data-i18n="skills-heading">Skills</h2>
+                    <div class="chips">
+                        <span class="chip">Applied Machine Learning</span>
+                        <span class="chip">Optimization &amp; Scheduling</span>
+                        <span class="chip">Recommender Systems</span>
+                        <span class="chip">LLM Agents &amp; RAG</span>
+                        <span class="chip">Computer Vision</span>
+                        <span class="chip">Deep Learning</span>
+                        <span class="chip">Robotics</span>
+                    </div>
+                    <details open style="margin-top: 1.25rem;">
+                        <summary>Programming Languages</summary>
+                        <p>Python, Kotlin, C/C++, SQL, Bash</p>
+                    </details>
+                    <details open>
+                        <summary>ML &amp; AI Frameworks</summary>
+                        <p>PyTorch, pandas, Hugging Face, scikit-learn, MLflow, OpenCV, NumPy, statsmodels</p>
+                    </details>
+                    <details open>
+                        <summary>Backend, Cloud &amp; Tools</summary>
+                        <p>FastAPI, Next.js / React, PostgreSQL, Supabase, Vercel, Docker, AWS, Git &amp; CI/CD, Linux
+                        </p>
+                    </details>
+                    <details open>
+                        <summary data-i18n="skills-languages">Spoken Languages</summary>
+                        <p><strong>Fluent:</strong> English (IELTS 7.5, C1), Czech (Native) ·
+                            <strong>Intermediate:</strong> German
+                        </p>
+                    </details>
+                </section>
+            </aside>
+        </main>
+    </div>
+
+    <script>
+        const header = document.querySelector("header");
+        const root = document.documentElement;
+
+        const setHeaderOffset = () => {
+            if (!header) return;
+            root.style.setProperty("--header-height", `${header.offsetHeight}px`);
+        };
+
+        setHeaderOffset();
+        window.addEventListener("resize", setHeaderOffset);
+        window.addEventListener("load", setHeaderOffset);
+
+        const nav = document.querySelector("nav[data-auto-nav]");
+        const allSections = Array.from(document.querySelectorAll("main section[id]"));
+        const content = document.querySelector(".content");
+        const skillsContainer = document.querySelector("aside.sticky-panel");
+        const skillsSection = skillsContainer?.querySelector("#skills") || null;
+        const narrowLayoutQuery = window.matchMedia ? window.matchMedia("(max-width: 960px)") : null;
+        let navLinks = [];
+
+        const placeSkillsSection = (shouldInline) => {
+            if (!skillsContainer || !skillsSection || !content) return;
+            if (shouldInline) {
+                // Keep skills visible at the top when the layout collapses to a single column.
+                content.insertAdjacentElement("afterbegin", skillsSection);
+                skillsContainer.style.display = "none";
+            } else {
+                if (skillsSection.parentElement !== skillsContainer) {
+                    skillsContainer.appendChild(skillsSection);
+                }
+                skillsContainer.style.removeProperty("display");
+            }
+        };
+
+        if (narrowLayoutQuery) {
+            placeSkillsSection(narrowLayoutQuery.matches);
+            const handleLayoutChange = (event) => placeSkillsSection(event.matches);
+            if (narrowLayoutQuery.addEventListener) {
+                narrowLayoutQuery.addEventListener("change", handleLayoutChange);
+            } else if (narrowLayoutQuery.addListener) {
+                narrowLayoutQuery.addListener(handleLayoutChange);
+            }
+        } else {
+            placeSkillsSection(window.innerWidth <= 960);
+            window.addEventListener("resize", () => placeSkillsSection(window.innerWidth <= 960));
+        }
+
+        if (nav) {
+            const fragment = document.createDocumentFragment();
+
+            allSections.forEach(section => {
+                const heading = section.querySelector("h1, h2, h3");
+                const label = section.dataset.navTitle?.trim() || heading?.textContent.trim() || section.id;
+                if (!label) {
+                    return;
+                }
+
+                const link = document.createElement("a");
+                link.href = `#${section.id}`;
+                link.textContent = label;
+                fragment.appendChild(link);
+            });
+
+            nav.textContent = "";
+            nav.appendChild(fragment);
+            navLinks = Array.from(nav.querySelectorAll("a"));
+        } else {
+            navLinks = Array.from(document.querySelectorAll("nav a"));
+        }
+
+        // Active nav highlighting on scroll
+
+        const updateActiveNav = () => {
+            const headerHeight = header ? header.offsetHeight : 0;
+            const triggerPoint = headerHeight + 80;
+            const sections = Array.from(document.querySelectorAll(".content section[id]"));
+            if (!sections.length) return;
+
+            let currentId = sections[0].id;
+            for (const section of sections) {
+                const rect = section.getBoundingClientRect();
+                if (rect.top <= triggerPoint) {
+                    currentId = section.id;
+                }
+            }
+
+            navLinks.forEach(link => {
+                const targetId = link.getAttribute("href")?.replace("#", "");
+                link.classList.toggle("active", targetId === currentId);
+            });
+        };
+
+        window.addEventListener("scroll", updateActiveNav, { passive: true });
+        updateActiveNav();
+
+        const downloadButton = document.getElementById("download-pdf");
+        const collapsibleSections = Array.from(document.querySelectorAll("section.collapsible details"));
+
+        const beforePrint = () => {
+            placeSkillsSection(true);
+            collapsibleSections.forEach(section => {
+                section.dataset.wasOpen = section.open ? "true" : "false";
+                if (!section.open) {
+                    section.open = true;
+                }
+            });
+        };
+
+        const afterPrint = () => {
+            collapsibleSections.forEach(section => {
+                if (section.dataset.wasOpen !== "true") {
+                    section.open = false;
+                }
+                delete section.dataset.wasOpen;
+            });
+            placeSkillsSection(narrowLayoutQuery ? narrowLayoutQuery.matches : window.innerWidth <= 960);
+        };
+
+        if (downloadButton) {
+            downloadButton.addEventListener("click", () => {
+                beforePrint();
+                window.print();
+            });
+        }
+
+        window.addEventListener("beforeprint", beforePrint);
+        window.addEventListener("afterprint", afterPrint);
+
+        const printMediaQuery = window.matchMedia ? window.matchMedia("print") : null;
+        if (printMediaQuery) {
+            const handlePrintChange = event => {
+                if (event.matches) {
+                    beforePrint();
+                } else {
+                    afterPrint();
+                }
+            };
+
+            if (printMediaQuery.addEventListener) {
+                printMediaQuery.addEventListener("change", handlePrintChange);
+            } else if (printMediaQuery.addListener) {
+                printMediaQuery.addListener(handlePrintChange);
+            }
+        }
+    </script>
+    <script>
+        (function () {
+            "use strict";
+
+            const I18N = {
+                en: {
+                    "tagline": "Applied ML and optimization engineer with experience in recommender systems, machine learning, optimization, computer vision, and robotics.",
+                    "online-resume": "Full interactive CV: <a href=\"https://tomnovota.github.io/resume/\">tomnovota.github.io/resume</a>",
+                    "download-pdf-btn": "Download printable PDF",
+                    "exp-heading": "Professional Experience",
+                    "job-ai-detem": "LLMs & Web Development, AI dětem",
+                    "ai-detem-1": "Tuned prompts for an interactive student chatbot, improving response quality and reliability.",
+                    "ai-detem-2": "Built a web app for managing questionnaires and data-collection pipelines.",
+                    "ai-detem-3": "Designed a tool that digitizes and auto-corrects student worksheets.",
+                    "ai-detem-4": "Sole coordinator of the project — communicated with the customer end-to-end, translated their needs into deliverables, and delivered solutions they were satisfied with.",
+                    "job-ecom": "AI Training for Employees, ECOM s.r.o.",
+                    "ecom-1": "Designed and delivered practical AI upskilling workshops.",
+                    "job-heli": "Business Analysis & Solution Proposal, Heli Food Fresh a.s.",
+                    "heli-1": "Analyzed a visual-inspection problem and recommended a computer-vision solution.",
+                    "job-blindspot": "AI Developer, Blindspot Solutions",
+                    "blindspot-1": "Solved a complex manufacturing scheduling problem with state-of-the-art optimization techniques (Kotlin).",
+                    "blindspot-2": "Worked directly with the client to resolve data inconsistencies in a cross-functional team.",
+                    "job-bosch": "AI Intern, Bosch",
+                    "bosch-1": "Got familiar with AI applications in manufacturing environment.",
+                    "bosch-2": "Worked on small tasks like creating a Python GUI and improving transfer-learning scripts.",
+                    "projects-heading": "Projects Portfolio",
+                    "projects-note": "Full collection on <a href=\"https://github.com/tomnovota/resume/tree/main/portfolio\">GitHub</a>.",
+                    "proj-pml": "Evaluation of TopK and Gated TopK sparsification in the CompresSAE framework.",
+                    "proj-mvi": "Fine-tuned a Czech RoBERTa model on the Czech National Corpus to classify text age-appropriateness.",
+                    "proj-mlp": "End-to-end CRISP-DM project forecasting demographic trends from 50 years of data.",
+                    "proj-scr": "Statistical forecasting of accommodation-occupancy trends.",
+                    "proj-kop": "Simulated-annealing variant with adaptive mechanisms for weighted Boolean satisfiability.",
+                    "proj-svz": "Computer-vision pipeline combining thermal and RGB data for projective transforms, segmentation, and real-unit measurement.",
+                    "edu-heading": "Education",
+                    "edu-exchange": "Exchange Semester",
+                    "coursework-heading": "Notable Extra Coursework",
+                    "thesis-title": "Master's Thesis",
+                    "thesis-desc": "Linear recommender model for a multi-behavior dataset.",
+                    "proj-lang-app-desc": "Mobile-first AI companion that translates real-life situations and turns them into personalized practice.",
+                    "proj-world-models-desc": "Research on probabilistic world models for robotics — description to be added.",
+                    "skills-llm": "AI Tools & LLMs",
+                    "skills-llm-tools-label": "AI Tools:",
+                    "skills-llm-desc": "Proficient with Perplexity for AI-assisted web search, AI chatbots, GitHub Copilot, and Claude Code in VS Code.",
+                    "skills-llm-api-label": "OpenAI API Integration:",
+                    "skills-llm-api": "Calling OpenAI APIs to add LLM capabilities to applications.",
+                    "skills-llm-rag-label": "Context Engineering & RAG:",
+                    "skills-llm-dev": "Building context-engineering and retrieval-augmented generation (RAG) workflows.",
+                    "pub-heading": "Publications",
+                    "dev-heading": "Self-Development",
+                    "honors-heading": "Honors & Awards",
+                    "honors-1": "Recognized for publishing peer-reviewed research.",
+                    "hobbies-heading": "Hobbies",
+                    "hobbies-1": "Team sports · Traveling · Cuban Salsa · Piano",
+                    "other-heading": "Other Work Experience",
+                    "other-it-tech": "IT Technician, SP-IT Limited",
+                    "other-it-tech-desc": "Diagnosed hardware/software issues, performed repairs, prophylaxis, and network maintenance.",
+                    "other-support": "Technical Support Operator, Starnet",
+                    "other-support-desc": "Resolved customer connectivity problems and coordinated service escalations.",
+                    "other-parcel": "Parcel Delivery Driver, Česká pošta",
+                    "other-fastfood": "Fast Food Delivery Driver, Prorozvoz",
+                    "other-boat": "Boat Rental Driver, Petr Putzer",
+                    "other-factory": "Factory Worker, Achilles",
+                    "teach-heading": "Teaching Experience",
+                    "teach-teacher": "Teacher of Informatics, ZŠ Hovorčovická 11",
+                    "teach-teacher-desc": "Led 17 classes for students aged 9–15.",
+                    "teach-tutor-populo": "Math Tutor, Populo",
+                    "teach-tutor-populo-desc": "Guided 7 students (ages 12–20) through mathematics topics.",
+                    "teach-tutor-private": "Math Tutor, Private Tutoring",
+                    "teach-tutor-private-desc": "Supported 4 students preparing for exams and competitions.",
+                    "teach-volunteer": "Volunteer Math Tutor",
+                    "teach-volunteer-desc": "Created tailored learning plans for a 15-year-old student with autism and ADHD.",
+                    "vol-heading": "Volunteering",
+                    "vol-caregiver": "Caregiver, Coronavirus Unit, KKN",
+                    "vol-website": "Website Consultant, Municipal Office",
+                    "vol-minecraft": "Minecraft Cup Organiser, Microsoft",
+                    "skills-heading": "Skills",
+                    "skills-prog": "Programming & Scripting",
+                    "skills-proficient": "Proficient:",
+                    "skills-familiar": "Familiar:",
+                    "skills-tools": "Tools & Libraries",
+                    "skills-libraries": "Libraries:",
+                    "skills-languages": "Languages",
+                    "skills-fluent": "Fluent:",
+                    "skills-intermediate": "Intermediate:",
+                    "summary-org": "My strengths include strong organizational skills — in both time and task management."
+                },
+                de: {
+                    "tagline": "Angewandter ML- und Optimierungsingenieur mit über 3 Jahren Erfahrung in Empfehlungssystemen, maschinellem Lernen, Optimierung, Computer Vision und Robotik.",
+                    "online-resume": "Vollständiger interaktiver Lebenslauf: <a href=\"https://tomnovota.github.io/resume/\">tomnovota.github.io/resume</a>",
+                    "download-pdf-btn": "Druckbare PDF herunterladen",
+                    "exp-heading": "Berufserfahrung",
+                    "job-ai-detem": "LLMs & Webentwicklung, AI dětem",
+                    "ai-detem-1": "Prompts für einen interaktiven Schüler-Chatbot optimiert und so Antwortqualität und Zuverlässigkeit verbessert.",
+                    "ai-detem-2": "Eine Web-App zur Verwaltung von Fragebögen und Datenerfassungs-Pipelines entwickelt.",
+                    "ai-detem-3": "Ein Tool entwickelt, das Schülerarbeitsblätter digitalisiert und automatisch korrigiert.",
+                    "ai-detem-4": "Alleiniger Koordinator des Projekts — kommunizierte durchgehend mit dem Kunden, übersetzte dessen Anforderungen in umsetzbare Lösungen und lieferte Ergebnisse, mit denen er zufrieden war.",
+                    "job-ecom": "KI-Schulung für Mitarbeiter, ECOM s.r.o.",
+                    "ecom-1": "Praktische KI-Weiterbildungs-Workshops konzipiert und durchgeführt.",
+                    "job-heli": "Geschäftsanalyse & Lösungsvorschlag, Heli Food Fresh a.s.",
+                    "heli-1": "Ein Problem der visuellen Inspektion analysiert und eine Computer-Vision-Lösung empfohlen.",
+                    "job-blindspot": "KI-Entwickler, Blindspot Solutions",
+                    "blindspot-1": "Ein komplexes Produktions-Planungsproblem mit modernsten Optimierungstechniken gelöst (Kotlin).",
+                    "blindspot-2": "Direkt mit dem Kunden gearbeitet, um Dateninkonsistenzen in einem funktionsübergreifenden Team zu beheben.",
+                    "job-bosch": "KI-Praktikant, Bosch",
+                    "bosch-1": "Mit KI-Anwendungen in der Fertigungsumgebung vertraut gemacht.",
+                    "bosch-2": "An kleineren Aufgaben gearbeitet, z. B. Erstellung einer Python-GUI und Verbesserung von Transfer-Learning-Skripten.",
+                    "projects-heading": "Projektportfolio",
+                    "projects-note": "Vollständige Sammlung auf <a href=\"https://github.com/tomnovota/resume/tree/main/portfolio\">GitHub</a>.",
+                    "proj-pml": "Evaluierung von TopK- und Gated-TopK-Sparsifikation im CompresSAE-Framework.",
+                    "proj-mvi": "Tschechisches RoBERTa-Modell feinabgestimmt, um die Altersangemessenheit von Texten zu klassifizieren (Tschechisches Nationalkorpus).",
+                    "proj-mlp": "End-to-End-CRISP-DM-Projekt zur Prognose demografischer Trends aus 50 Jahren Daten.",
+                    "proj-scr": "Statistische Prognose von Belegungstrends in Unterkünften.",
+                    "proj-kop": "Simulated-Annealing-Variante mit adaptiven Mechanismen für gewichtete Boolesche Erfüllbarkeit.",
+                    "proj-svz": "Computer-Vision-Pipeline, die Wärme- und RGB-Daten für projektive Transformationen, Segmentierung und Messung in realen Einheiten kombiniert.",
+                    "edu-heading": "Ausbildung",
+                    "edu-exchange": "Austauschsemester",
+                    "coursework-heading": "Bemerkenswerte Zusatzkurse",
+                    "thesis-title": "Masterarbeit",
+                    "thesis-desc": "Linear recommender model for a multi-behavior dataset.",
+                    "proj-lang-app-desc": "Mobile-First-KI-Sprachbegleiter, der Alltagssituationen übersetzt und in personalisiertes Üben verwandelt.",
+                    "proj-world-models-desc": "Forschung zu probabilistischen Weltmodellen für die Robotik — Beschreibung folgt.",
+                    "skills-llm": "KI-Tools & LLMs",
+                    "skills-llm-tools-label": "KI-Tools:",
+                    "skills-llm-desc": "Sicherer Umgang mit Perplexity für KI-gestützte Websuche, KI-Chatbots, GitHub Copilot und Claude Code in VS Code.",
+                    "skills-llm-api-label": "OpenAI-API-Integration:",
+                    "skills-llm-api": "Einbindung von OpenAI-APIs in Anwendungen.",
+                    "skills-llm-rag-label": "Context Engineering & RAG:",
+                    "skills-llm-dev": "Aufbau von Workflows für Context Engineering und Retrieval-Augmented Generation (RAG).",
+                    "pub-heading": "Publikationen",
+                    "dev-heading": "Weiterbildung",
+                    "honors-heading": "Auszeichnungen",
+                    "honors-1": "Für die Veröffentlichung von Peer-Review-Forschung ausgezeichnet.",
+                    "hobbies-heading": "Hobbys",
+                    "hobbies-1": "Teamsport · Reisen · Kubanische Salsa · Klavier",
+                    "other-heading": "Weitere Berufserfahrung",
+                    "other-it-tech": "IT-Techniker, SP-IT Limited",
+                    "other-it-tech-desc": "Hardware-/Softwareprobleme diagnostiziert, Reparaturen, Wartung und Netzwerkpflege durchgeführt.",
+                    "other-support": "Technischer Support-Mitarbeiter, Starnet",
+                    "other-support-desc": "Kundenverbindungsprobleme gelöst und Serviceeskalationen koordiniert.",
+                    "other-parcel": "Paketzusteller, Česká pošta",
+                    "other-fastfood": "Fast-Food-Lieferfahrer, Prorozvoz",
+                    "other-boat": "Bootsverleih-Fahrer, Petr Putzer",
+                    "other-factory": "Fabrikarbeiter, Achilles",
+                    "teach-heading": "Lehrerfahrung",
+                    "teach-teacher": "Informatiklehrer, ZŠ Hovorčovická 11",
+                    "teach-teacher-desc": "17 Klassen für Schüler im Alter von 9–15 Jahren geleitet.",
+                    "teach-tutor-populo": "Mathe-Nachhilfelehrer, Populo",
+                    "teach-tutor-populo-desc": "7 Schüler (12–20 Jahre) durch Mathematikthemen begleitet.",
+                    "teach-tutor-private": "Mathe-Nachhilfelehrer, privat",
+                    "teach-tutor-private-desc": "4 Schüler bei Prüfungs- und Wettbewerbsvorbereitung unterstützt.",
+                    "teach-volunteer": "Ehrenamtlicher Mathe-Nachhilfelehrer",
+                    "teach-volunteer-desc": "Individuelle Lernpläne für einen 15-jährigen Schüler mit Autismus und ADHS erstellt.",
+                    "vol-heading": "Ehrenamt",
+                    "vol-caregiver": "Pflegekraft, Coronavirus-Station, KKN",
+                    "vol-website": "Website-Berater, Gemeindeamt",
+                    "vol-minecraft": "Minecraft-Cup-Organisator, Microsoft",
+                    "skills-heading": "Kenntnisse",
+                    "skills-prog": "Programmierung & Skripting",
+                    "skills-proficient": "Geübt:",
+                    "skills-familiar": "Vertraut:",
+                    "skills-tools": "Tools & Bibliotheken",
+                    "skills-libraries": "Bibliotheken:",
+                    "skills-languages": "Sprachen",
+                    "skills-fluent": "Fließend:",
+                    "skills-intermediate": "Mittelstufe:",
+                    "summary-org": "Zu meinen Stärken gehören ausgeprägte organisatorische Fähigkeiten — sowohl im Zeit- als auch im Aufgabenmanagement."
+                },
+                cs: {
+                    "tagline": "Inženýr aplikovaného strojového učení a optimalizace s více než 3 lety zkušeností v doporučovacích systémech, strojovém učení, optimalizaci, počítačovém vidění a robotice.",
+                    "online-resume": "Plně interaktivní životopis: <a href=\"https://tomnovota.github.io/resume/\">tomnovota.github.io/resume</a>",
+                    "download-pdf-btn": "Stáhnout PDF k tisku",
+                    "exp-heading": "Pracovní zkušenosti",
+                    "job-ai-detem": "LLM a vývoj webu, AI dětem",
+                    "ai-detem-1": "Ladil prompty pro interaktivního studentského chatbota, zlepšil kvalitu a spolehlivost odpovědí.",
+                    "ai-detem-2": "Postavil webovou aplikaci pro správu dotazníků a sběr dat.",
+                    "ai-detem-3": "Navrhl nástroj, který digitalizuje a automaticky opravuje studentské pracovní listy.",
+                    "ai-detem-4": "Jediný koordinátor projektu — komunikoval se zákazníkem end-to-end, převáděl jeho potřeby do konkrétních řešení a dodal výsledky, se kterými byl spokojen.",
+                    "job-ecom": "Školení AI pro zaměstnance, ECOM s.r.o.",
+                    "ecom-1": "Navrhl a vedl praktické workshopy pro zvýšení dovedností v AI.",
+                    "job-heli": "Obchodní analýza a návrh řešení, Heli Food Fresh a.s.",
+                    "heli-1": "Analyzoval problém vizuální inspekce a doporučil řešení založené na počítačovém vidění.",
+                    "job-blindspot": "AI vývojář, Blindspot Solutions",
+                    "blindspot-1": "Vyřešil komplexní výrobní plánovací problém pomocí moderních optimalizačních technik (Kotlin).",
+                    "blindspot-2": "Přímo spolupracoval s klientem na odstranění datových nesrovnalostí v mezifunkčním týmu.",
+                    "job-bosch": "AI stážista, Bosch",
+                    "bosch-1": "Seznámil se s aplikacemi AI ve výrobním prostředí.",
+                    "bosch-2": "Pracoval na menších úkolech, např. vytvoření Python GUI a vylepšení skriptů pro transfer learning.",
+                    "projects-heading": "Portfolio projektů",
+                    "projects-note": "Kompletní kolekce na <a href=\"https://github.com/tomnovota/resume/tree/main/portfolio\">GitHubu</a>.",
+                    "proj-pml": "Vyhodnocení sparsifikace TopK a Gated TopK v rámci CompresSAE.",
+                    "proj-mvi": "Doladil český model RoBERTa na Českém národním korpusu pro klasifikaci věkové vhodnosti textu.",
+                    "proj-mlp": "Kompletní CRISP-DM projekt předpovídající demografické trendy z 50 let dat.",
+                    "proj-scr": "Statistické předpovídání trendů obsazenosti ubytování.",
+                    "proj-kop": "Varianta simulovaného žíhání s adaptivními mechanismy pro váženou booleovskou splnitelnost.",
+                    "proj-svz": "Pipeline počítačového vidění kombinující termální a RGB data pro projektivní transformace, segmentaci a měření v reálných jednotkách.",
+                    "edu-heading": "Vzdělání",
+                    "edu-exchange": "Výměnný semestr",
+                    "coursework-heading": "Významné doplňkové kurzy",
+                    "thesis-title": "Diplomová práce",
+                    "thesis-desc": "Linear recommender model for a multi-behavior dataset.",
+                    "proj-lang-app-desc": "Mobilní AI jazykový společník, který překládá reálné situace a mění je v personalizované procvičování.",
+                    "proj-world-models-desc": "Výzkum pravděpodobnostních modelů světa v robotice — popis bude doplněn.",
+                    "skills-llm": "AI nástroje a LLM",
+                    "skills-llm-tools-label": "AI nástroje:",
+                    "skills-llm-desc": "Zkušený uživatel Perplexity pro vyhledávání na webu s pomocí AI, AI chatbotů, GitHub Copilota a Claude Code ve VS Code.",
+                    "skills-llm-api-label": "Integrace OpenAI API:",
+                    "skills-llm-api": "Volání OpenAI API z aplikací.",
+                    "skills-llm-rag-label": "Context engineering a RAG:",
+                    "skills-llm-dev": "Tvorba workflow pro context engineering a RAG (retrieval-augmented generation).",
+                    "pub-heading": "Publikace",
+                    "dev-heading": "Sebevzdělávání",
+                    "honors-heading": "Ocenění",
+                    "honors-1": "Oceněn za publikování recenzovaného výzkumu.",
+                    "hobbies-heading": "Zájmy",
+                    "hobbies-1": "Týmové sporty · Cestování · Kubánská salsa · Klavír",
+                    "other-heading": "Další pracovní zkušenosti",
+                    "other-it-tech": "IT technik, SP-IT Limited",
+                    "other-it-tech-desc": "Diagnostikoval hardwarové/softwarové problémy, prováděl opravy, údržbu a správu sítě.",
+                    "other-support": "Operátor technické podpory, Starnet",
+                    "other-support-desc": "Řešil problémy s připojením zákazníků a koordinoval eskalace služeb.",
+                    "other-parcel": "Doručovatel balíků, Česká pošta",
+                    "other-fastfood": "Kurýr rychlého občerstvení, Prorozvoz",
+                    "other-boat": "Řidič půjčovny lodí, Petr Putzer",
+                    "other-factory": "Tovární dělník, Achilles",
+                    "teach-heading": "Pedagogické zkušenosti",
+                    "teach-teacher": "Učitel informatiky, ZŠ Hovorčovická 11",
+                    "teach-teacher-desc": "Vedl 17 tříd pro žáky ve věku 9–15 let.",
+                    "teach-tutor-populo": "Doučovatel matematiky, Populo",
+                    "teach-tutor-populo-desc": "Provedl 7 studentů (12–20 let) matematickými tématy.",
+                    "teach-tutor-private": "Doučovatel matematiky, soukromě",
+                    "teach-tutor-private-desc": "Podpořil 4 studenty při přípravě na zkoušky a soutěže.",
+                    "teach-volunteer": "Dobrovolný doučovatel matematiky",
+                    "teach-volunteer-desc": "Vytvořil individuální výukové plány pro 15letého studenta s autismem a ADHD.",
+                    "vol-heading": "Dobrovolnictví",
+                    "vol-caregiver": "Pečovatel, koronavirové oddělení, KKN",
+                    "vol-website": "Konzultant webových stránek, městský úřad",
+                    "vol-minecraft": "Organizátor Minecraft Cupu, Microsoft",
+                    "skills-heading": "Dovednosti",
+                    "skills-prog": "Programování a skriptování",
+                    "skills-proficient": "Zkušený:",
+                    "skills-familiar": "Znalý:",
+                    "skills-tools": "Nástroje a knihovny",
+                    "skills-libraries": "Knihovny:",
+                    "skills-languages": "Jazyky",
+                    "skills-fluent": "Plynně:",
+                    "skills-intermediate": "Mírně pokročilý:",
+                    "summary-org": "Mojí předností jsou silné organizační schopnosti — časové i úkolové."
+                },
+                zh: {
+                    "tagline": "擁有 3 年以上經驗的應用機器學習與最佳化工程師，專精於推薦系統、機器學習、最佳化、電腦視覺與機器人技術。",
+                    "online-resume": "完整互動式履歷：<a href=\"https://tomnovota.github.io/resume/\">tomnovota.github.io/resume</a>",
+                    "download-pdf-btn": "下載可列印的 PDF",
+                    "exp-heading": "工作經驗",
+                    "job-ai-detem": "大型語言模型與網頁開發，AI dětem",
+                    "ai-detem-1": "調校互動式學生聊天機器人的提示詞，提升回覆品質與可靠性。",
+                    "ai-detem-2": "建置用於管理問卷與資料收集流程的網頁應用程式。",
+                    "ai-detem-3": "設計可數位化並自動批改學生作業單的工具。",
+                    "ai-detem-4": "專案的唯一協調人——與客戶端對端溝通，將他們的需求轉化為交付的解決方案，並交付了令客戶滿意的成果。",
+                    "job-ecom": "員工 AI 培訓，ECOM s.r.o.",
+                    "ecom-1": "設計並交付實用的 AI 技能提升工作坊。",
+                    "job-heli": "商業分析與解決方案提案，Heli Food Fresh a.s.",
+                    "heli-1": "分析視覺檢測問題，並建議以電腦視覺為基礎的解決方案。",
+                    "job-blindspot": "AI 開發工程師，Blindspot Solutions",
+                    "blindspot-1": "以最先進的最佳化技術解決複雜的製造排程問題（Kotlin）。",
+                    "blindspot-2": "與客戶直接合作，在跨職能團隊中解決資料不一致的問題。",
+                    "job-bosch": "AI 實習生，Bosch",
+                    "bosch-1": "熟悉製造環境中的 AI 應用。",
+                    "bosch-2": "處理小型任務，例如建立 Python GUI 與改良遷移學習腳本。",
+                    "projects-heading": "專案作品集",
+                    "projects-note": "完整收藏於 <a href=\"https://github.com/tomnovota/resume/tree/main/portfolio\">GitHub</a>。",
+                    "proj-pml": "評估 CompresSAE 框架中的 TopK 與 Gated TopK 稀疏化。",
+                    "proj-mvi": "以捷克國家語料庫微調捷克 RoBERTa 模型，分類文本的年齡適宜性。",
+                    "proj-mlp": "端到端的 CRISP-DM 專案，以 50 年資料預測人口趨勢。",
+                    "proj-scr": "對住宿入住率趨勢進行統計預測。",
+                    "proj-kop": "具備自適應機制的模擬退火變體，用於加權布林可滿足性問題。",
+                    "proj-svz": "結合熱成像與 RGB 資料的電腦視覺流程，用於投影轉換、分割與實際單位量測。",
+                    "edu-heading": "學歷",
+                    "edu-exchange": "交換學期",
+                    "coursework-heading": "重要額外課程",
+                    "thesis-title": "碩士論文",
+                    "thesis-desc": "Linear recommender model for a multi-behavior dataset.",
+                    "proj-lang-app-desc": "以行動裝置為先的 AI 語言伴侶，能翻譯真實生活情境並轉化為個人化練習。",
+                    "proj-world-models-desc": "機器人學中機率世界模型的研究——說明待補充。",
+                    "skills-llm": "AI 工具與 LLM",
+                    "skills-llm-tools-label": "AI 工具：",
+                    "skills-llm-desc": "熟練使用 Perplexity 進行 AI 輔助網路搜尋，並使用 AI 聊天機器人、VS Code 中的 GitHub Copilot 和 Claude Code。",
+                    "skills-llm-api-label": "OpenAI API 整合：",
+                    "skills-llm-api": "在應用程式中呼叫 OpenAI API。",
+                    "skills-llm-rag-label": "Context Engineering 與 RAG：",
+                    "skills-llm-dev": "建立 context engineering 與檢索增強生成（RAG）工作流程。",
+                    "pub-heading": "出版物",
+                    "dev-heading": "自我進修",
+                    "honors-heading": "榮譽與獎項",
+                    "honors-1": "因發表經同儕審查的研究而獲表揚。",
+                    "hobbies-heading": "興趣",
+                    "hobbies-1": "團隊運動 · 旅行 · 古巴騷莎 · 鋼琴",
+                    "other-heading": "其他工作經驗",
+                    "other-it-tech": "IT 技術員，SP-IT Limited",
+                    "other-it-tech-desc": "診斷硬體／軟體問題，執行維修、保養與網路維護。",
+                    "other-support": "技術支援專員，Starnet",
+                    "other-support-desc": "解決客戶連線問題並協調服務升級。",
+                    "other-parcel": "包裹外送員，Česká pošta",
+                    "other-fastfood": "速食外送員，Prorozvoz",
+                    "other-boat": "租船駕駛，Petr Putzer",
+                    "other-factory": "工廠作業員，Achilles",
+                    "teach-heading": "教學經驗",
+                    "teach-teacher": "資訊科技教師，ZŠ Hovorčovická 11",
+                    "teach-teacher-desc": "帶領 17 個班級，學生年齡 9–15 歲。",
+                    "teach-tutor-populo": "數學家教，Populo",
+                    "teach-tutor-populo-desc": "指導 7 名學生（12–20 歲）數學主題。",
+                    "teach-tutor-private": "數學家教，私人授課",
+                    "teach-tutor-private-desc": "協助 4 名學生準備考試與競賽。",
+                    "teach-volunteer": "志願數學家教",
+                    "teach-volunteer-desc": "為一名患有自閉症與過動症的 15 歲學生設計個別化學習計畫。",
+                    "vol-heading": "志願服務",
+                    "vol-caregiver": "照護人員，新冠病房，KKN",
+                    "vol-website": "網站顧問，市政辦公室",
+                    "vol-minecraft": "Minecraft Cup 主辦人，Microsoft",
+                    "skills-heading": "技能",
+                    "skills-prog": "程式設計與腳本",
+                    "skills-proficient": "精通：",
+                    "skills-familiar": "熟悉：",
+                    "skills-tools": "工具與函式庫",
+                    "skills-libraries": "函式庫：",
+                    "skills-languages": "語言",
+                    "skills-fluent": "流利：",
+                    "skills-intermediate": "中級：",
+                    "summary-org": "我的強項之一是優秀的組織能力——無論是時間管理還是任務管理。"
+                }
+            };
+
+            const nav = document.querySelector("nav[data-auto-nav]");
+            const sections = Array.from(document.querySelectorAll("main section[id]"));
+            const langButtons = Array.from(document.querySelectorAll(".lang-switcher button[data-lang]"));
+
+            const getSectionLabel = (section) => {
+                const heading = section.querySelector("h1, h2, h3, summary");
+                return heading ? heading.textContent.trim() : section.id;
+            };
+
+            const buildNav = () => {
+                if (!nav) return;
+                const fragment = document.createDocumentFragment();
+                sections.forEach((section) => {
+                    const label = getSectionLabel(section);
+                    if (!label) return;
+                    const link = document.createElement("a");
+                    link.href = "#" + section.id;
+                    link.textContent = label;
+                    fragment.appendChild(link);
+                });
+                nav.textContent = "";
+                nav.appendChild(fragment);
+                navLinks = Array.from(nav.querySelectorAll("a"));
+                if (typeof updateActiveNav === "function") {
+                    updateActiveNav();
+                }
+            };
+
+            const applyLanguage = (lang) => {
+                if (!I18N[lang]) lang = "en";
+                const dict = I18N[lang];
+
+                document.documentElement.lang = (lang === "zh") ? "zh-Hant" : lang;
+
+                document.querySelectorAll("[data-i18n]").forEach((el) => {
+                    const key = el.getAttribute("data-i18n");
+                    if (dict[key] != null) el.textContent = dict[key];
+                });
+                document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+                    const key = el.getAttribute("data-i18n-html");
+                    if (dict[key] != null) el.innerHTML = dict[key];
+                });
+
+                langButtons.forEach((btn) => {
+                    btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+                });
+
+                buildNav();
+
+                try { localStorage.setItem("lang", lang); } catch (e) { /* ignore */ }
+            };
+
+            langButtons.forEach((btn) => {
+                btn.addEventListener("click", () => applyLanguage(btn.getAttribute("data-lang")));
+            });
+
+            // Multi-language switcher is disabled for now.
+            // applyLanguage("en");
+        })();
+    </script>
+</body>
+
+</html>
