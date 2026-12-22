@@ -1,0 +1,8 @@
+latex/*
+.vscode/*
+push.sh
+motivation_letters/*
+node_modules/
+_site/
+/resume-en.pdf
+/resume-cz.pdf

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Tomáš Novotný · AI Engineer · CV & Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- The root URL is in CVs already sent out: send visitors on to the language they chose last (default English). -->
+    <script>
+        (() => {
+            let lang = "en";
+            try { if (localStorage.getItem("lang") === "cz") lang = "cz"; } catch { }
+            location.replace(`${lang}/${location.protocol === "file:" ? "index.html" : ""}${location.hash}`);
+        })();
+    </script>
+    <noscript>
+        <meta http-equiv="refresh" content="0; url=en/" />
+    </noscript>
+    <link rel="canonical" href="https://tomnovota.github.io/resume/en/" />
+    <link rel="alternate" hreflang="en" href="https://tomnovota.github.io/resume/en/" />
+    <link rel="alternate" hreflang="cs" href="https://tomnovota.github.io/resume/cz/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+</head>
+
+<body>
+    <p><a href="en/">CV in English</a> · <a href="cz/" lang="cs">Životopis česky</a></p>
+</body>
+
+</html>

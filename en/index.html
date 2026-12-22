@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Tomáš Novotný · AI Engineer · CV & Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description"
+        content="Curriculum vitae and portfolio of Tomáš Novotný, AI Engineer specializing in applied ML, optimization, recommender systems, and LLM applications." />
+    <meta name="author" content="Tomáš Novotný" />
+    <meta property="og:title" content="Tomáš Novotný · AI Engineer · CV & Portfolio" />
+    <meta property="og:description"
+        content="Applied ML and optimization engineer specializing in LLM systems, combinatorial optimization, and recommender systems." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tomnovota.github.io/resume/en/" />
+    <meta property="og:image" content="https://tomnovota.github.io/resume/pic/profile.jpg" />
+    <link rel="alternate" hreflang="en" href="https://tomnovota.github.io/resume/en/" />
+    <link rel="alternate" hreflang="cs" href="https://tomnovota.github.io/resume/cz/" />
+    <link rel="alternate" hreflang="x-default" href="https://tomnovota.github.io/resume/" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Tomáš Novotný",
+            "jobTitle": "AI Engineer",
+            "email": "novotny.tomas.personal@gmail.com",
+            "url": "https://tomnovota.github.io/resume/",
+            "alumniOf": "Czech Technical University in Prague",
+            "knowsAbout": [
+                "Machine Learning",
+                "Large Language Models",
+                "Optimization",
+                "Recommender Systems",
+                "Computer Vision"
+            ],
+            "sameAs": [
+                "https://github.com/tomnovota",
+                "https://www.linkedin.com/in/tomnovota/"
+            ]
+        }
+    </script>
+    <link rel="stylesheet" href="../css/resume.css" />
+</head>
+
+<body>
+    <header>
+        <nav class="lang-switch" aria-label="Language">
+            <a href="../en/" hreflang="en" lang="en" aria-current="page">EN</a>
+            <a href="../cz/" hreflang="cs" lang="cs">CZ</a>
+        </nav>
+        <div class="header-content">
+            <h1>Tomáš Novotný</h1>
+            <p class="tagline">Applied ML engineer for LLM systems, combinatorial optimization, and recommender
+                systems, from mathematical formulation to production. As AI takes over more of the implementation,
+                I focus on what stays human: framing problems, owning decisions, verifying results, and
+                communicating clearly with AI tools, colleagues, and clients.</p>
+            <p class="online-resume">Full interactive CV &amp; portfolio: <a
+                    href="https://tomnovota.github.io/resume/en/">tomnovota.github.io/resume/en</a></p>
+            <p>
+                <a href="mailto:novotny.tomas.personal@gmail.com">novotny.tomas.personal@gmail.com</a> ·
+                <!-- pdf-only --><span class="pdf-only"><a href="tel:+420792342131">(+420) 792 342 131</a> ·
+                </span><!-- /pdf-only -->
+                <a href="https://www.linkedin.com/in/tomnovota/">LinkedIn</a> ·
+                <a href="https://github.com/tomnovota">GitHub</a>
+            </p>
+            <div class="header-actions">
+                <a class="download-btn" href="../resume-en.pdf" download="Tomas_Novotny_CV.pdf">Download PDF</a>
+            </div>
+        </div>
+        <img class="profile-photo" src="../pic/profile.jpg" alt="Profile picture of Tomáš Novotný" />
+    </header>
+
+    <main>
+        <nav data-auto-nav aria-label="Sections"></nav>
+
+        <!-- The aside comes before .content in the DOM so that skills appear first on mobile and in the PDF;
+             on desktop the grid places it in the right-hand column. -->
+        <aside class="sticky-panel">
+            <section id="skills">
+                <h2>Skills</h2>
+                <div class="chips">
+                    <span class="chip">Applied Machine Learning</span>
+                    <span class="chip">LLM Agents &amp; RAG</span>
+                    <span class="chip">Optimization &amp; Scheduling</span>
+                    <span class="chip">Recommender Systems</span>
+                    <span class="chip">Computer Vision</span>
+                    <span class="chip">Deep Learning</span>
+                    <span class="chip">Robotics</span>
+                </div>
+                <details open class="first">
+                    <summary>Programming Languages</summary>
+                    <p>Python, Kotlin, TypeScript, C/C++, Bash</p>
+                </details>
+                <details open>
+                    <summary>ML &amp; AI</summary>
+                    <p>PyTorch, Hugging Face, scikit-learn, pandas, NumPy,
+                        statsmodels, OpenCV, MLflow, OpenAI API</p>
+                </details>
+                <details open>
+                    <summary>Backend, Data &amp; Tools</summary>
+                    <p>FastAPI, Next.js / React, PostgreSQL, Supabase, ETL, Power BI, Docker, AWS,
+                        Vercel, Git &amp; CI/CD, Linux</p>
+                </details>
+                <details open>
+                    <summary>Languages</summary>
+                    <p>Czech (native) · English (C1, IELTS 7.5) · German (B1)</p>
+                </details>
+            </section>
+        </aside>
+
+        <div class="content">
+            <section id="experience">
+                <h2>Professional Experience</h2>
+                <div class="item">
+                    <strong>Informatics Teacher, ZŠ Hovorčovická</strong>
+                    <div class="meta">Sep 2025 – Jun 2026 · Prague</div>
+                    <span>Taught informatics to 17 classes of students aged 9–15.</span>
+                </div>
+                <div class="item">
+                    <strong>LLM Engineer &amp; Full-Stack Developer, AI dětem</strong>
+                    <div class="meta">Oct 2024 – Dec 2025 · Prague</div>
+                    <ol class="job-projects">
+                        <li><strong>Interactive student chatbot</strong> — engineered and evaluated system prompts,
+                            improving response quality, pedagogical safety, and reliability.</li>
+                        <li><strong>Questionnaire &amp; data-collection web app</strong> — built a production web
+                            application with a PostgreSQL backend for managing school surveys and data collection.</li>
+                        <li><strong>Worksheet digitization &amp; auto-grading tool</strong> — built a pipeline that
+                            reads handwritten and printed student worksheets with vision LLMs and grades them
+                            automatically.</li>
+                    </ol>
+                    <span>Technical project lead: managed client requirements end-to-end, designed the deliverables,
+                        and deployed them to production.</span>
+                    <div class="item-stack"><strong>Stack:</strong> Python · FastAPI · PostgreSQL · OpenAI API
+                        (incl. vision) · Docker &nbsp;·&nbsp; <strong>Skills:</strong> prompt engineering · LLM
+                        application architecture · client leadership · full-stack delivery</div>
+                </div>
+                <div class="item">
+                    <strong>AI Developer, Blindspot Solutions</strong>
+                    <div class="meta">Jul 2024 – Jun 2025 · Prague</div>
+                    <span>Modeled a large manufacturer's production-scheduling and resource-allocation domain on the
+                        company's in-house iterative combinatorial optimization framework (Kotlin).</span>
+                    <span>Built the backend of the scheduling tool delivered to the client and deployed on AWS.</span>
+                    <span>Worked in a 6-person agile team directly with the client's domain experts to model
+                        real-world business constraints and resolve data inconsistencies.</span>
+                    <div class="item-stack"><strong>Stack:</strong> Kotlin · AWS · Git · CI/CD &nbsp;·&nbsp;
+                        <strong>Skills:</strong> combinatorial optimization · constraint modeling · manufacturing
+                        scheduling · backend development · client collaboration
+                    </div>
+                </div>
+                <div class="item">
+                    <strong>AI Consultant &amp; Workshop Instructor, ECOM s.r.o.</strong>
+                    <div class="meta">Jun 2025 · Prague</div>
+                    <span>Designed and delivered hands-on generative AI and LLM workshops for company staff, focused on
+                        practical workflow automation and prompt engineering.</span>
+                </div>
+                <div class="item">
+                    <strong>Computer Vision Consultant, Heli Food Fresh a.s.</strong>
+                    <div class="meta">Apr 2025 – Jun 2025 · Prague</div>
+                    <span>Analyzed visual quality-inspection bottlenecks in industrial food production, evaluated the
+                        feasibility of automated optical inspection, and wrote a vendor-neutral technical solution
+                        specification.</span>
+                </div>
+                <div class="item">
+                    <strong>AI Intern, Bosch</strong>
+                    <div class="meta">Oct 2022 – Jun 2023 · České Budějovice</div>
+                    <span>Developed an internal Python desktop GUI supporting factory-line operators in automated
+                        visual quality inspection.</span>
+                    <span>Maintained and improved transfer-learning training scripts for manufacturing defect
+                        classification.</span>
+                    <div class="item-stack"><strong>Stack:</strong> Python · TensorFlow &nbsp;·&nbsp;
+                        <strong>Skills:</strong> transfer learning · computer vision tooling · manufacturing AI
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects">
+                <h2>Projects Portfolio</h2>
+                <div class="item">
+                    <div>
+                        <strong><a
+                                href="https://github.com/tomnovota/resume/blob/main/portfolio/machine-learning/language-companion/report.md">Language
+                                Companion App</a></strong>
+                        · <a href="https://src-tan-omega-63.vercel.app/">Live App</a>
+                        · <a href="https://tomnovota.github.io/resume/video/language-companion-demo.mp4">Demo Video
+                            (3:16)</a>
+                    </div>
+                    <span>Mobile-first AI companion that translates real-life situations from photos and conversations
+                        and turns them into personalized lessons planned by a tool-using agent with long-term memory.
+                        Built in a team of two, where I led the project and owned every part. Evaluated on real photos
+                        from Taipei; resisted prompt injection
+                        and unsafe instructions in every test run.</span>
+                    <div class="item-stack"><strong>Stack:</strong> Next.js · TypeScript · Supabase (PostgreSQL) ·
+                        OpenAI API · Vercel &nbsp;·&nbsp; <strong>Skills:</strong> LLM agents &amp; tool calling ·
+                        RAG &amp; embeddings · structured outputs · LLM evaluation · full-stack architecture</div>
+                </div>
+                <div class="item">
+                    <div>
+                        <strong><a
+                                href="https://tomnovota.github.io/resume/portfolio/robotics/icem-vs-cem-learned-models-poster.pdf">When
+                                Does iCEM Outperform CEM on a Learned World Model?</a></strong>
+                        · Poster, NTU, team of five
+                    </div>
+                    <span>Compared sampling-based MPC planners on learned PETS world models in MuJoCo. I added
+                        mean- vs best-plan execution and ran its first ablation, the poster's main finding (flips cut
+                        from 14 to 6 per 400 episodes), and built the GPU-cluster experiment pipeline.</span>
+                    <div class="item-stack"><strong>Stack:</strong> Python · PyTorch · MuJoCo · PBS &nbsp;·&nbsp;
+                        <strong>Skills:</strong> model-based RL · MPC · probabilistic ensembles · ablation studies</div>
+                </div>
+                <div class="item">
+                    <strong>Take-home Case Studies</strong>
+                    <span><a
+                            href="https://github.com/tomnovota/resume/blob/main/portfolio/case-studies/llm-cost-optimisation.md">LLM
+                            cost optimisation</a>: why a cheaper model didn't cut an assistant's bill, and a gated
+                        redesign (−57% now, −88% target) held to the incumbent's own noise floor.</span>
+                    <span><a
+                            href="https://github.com/tomnovota/resume/blob/main/portfolio/case-studies/search-ranking-product.md">Search
+                            ranking</a>: query-log analysis and a product plan for business search.</span>
+                </div>
+                <div class="item">
+                    <strong><a
+                            href="https://tomnovota.github.io/resume/portfolio/machine-learning/sparse-embedding-compression.pdf">Sparse
+                            Embedding Compression for Recommender Systems</a></strong>
+                    <span>Empirical evaluation of TopK and Gated TopK sparsification within the CompresSAE autoencoder
+                        framework for memory-efficient recommender embeddings.</span>
+                    <div class="item-stack"><strong>Stack:</strong> Python · PyTorch · CompresSAE &nbsp;·&nbsp;
+                        <strong>Skills:</strong> recommender systems · sparse autoencoders · embedding compression
+                    </div>
+                </div>
+                <div class="item">
+                    <strong><a
+                            href="https://tomnovota.github.io/resume/portfolio/machine-learning/czech-text-age-classification.pdf">Age-Appropriateness
+                            Classification of Czech Texts</a></strong>
+                    <span>Fine-tuned a pretrained Czech RoBERTa model on the Czech National Corpus to classify text
+                        complexity and age-appropriateness for students.</span>
+                    <div class="item-stack"><strong>Stack:</strong> Python · Hugging Face Transformers · PyTorch
+                        &nbsp;·&nbsp; <strong>Skills:</strong> NLP · transformer fine-tuning · text classification ·
+                        evaluation</div>
+                </div>
+                <div class="item">
+                    <strong><a
+                            href="https://tomnovota.github.io/resume/portfolio/machine-learning/population-forecasting.html">Predicting
+                            Population Changes in Czech Municipalities</a></strong>
+                    <span>End-to-end CRISP-DM demographic forecasting on 50 years of municipal data, with demographic
+                        continuity reconstruction and gradient-boosted trees.</span>
+                    <div class="item-stack"><strong>Stack:</strong> Python · XGBoost · scikit-learn · pandas · NumPy
+                        &nbsp;·&nbsp; <strong>Skills:</strong> CRISP-DM · forecasting · feature engineering · missing
+                        data imputation</div>
+                </div>
+            </section>
+
+            <section id="education">
+                <h2>Education</h2>
+                <div class="item">
+                    <strong>Master of Science, Knowledge Engineering</strong>
+                    <div class="meta">Jun 2024 – Jun 2027 (expected) · Prague</div>
+                    <span>Czech Technical University in Prague, Faculty of Information Technology</span>
+                    <span>Thesis (in progress): linear autoencoder for a multi-behavior recommendation.</span>
+                </div>
+                <div class="item">
+                    <strong>Exchange Semester</strong>
+                    <div class="meta">Sep 2026 – Dec 2026 · Taipei</div>
+                    <span>National Taiwan University, Graduate Institute of Computer Science</span>
+                </div>
+                <div class="item">
+                    <strong><a href="https://prg.ai/minor/">prg.ai Minor</a></strong>
+                    <div class="meta">Apr 2025 – Jun 2027 (expected) · Prague</div>
+                    <span>Inter-university AI/ML program for CTU and Charles University students, connected to the
+                        Prague AI ecosystem.</span>
+                </div>
+                <div class="item">
+                    <strong>Bachelor of Science, Artificial Intelligence</strong>
+                    <div class="meta">Sep 2021 – Jun 2024 · Prague</div>
+                    <span>Czech Technical University in Prague, Faculty of Information Technology</span>
+                </div>
+
+                <h3 class="subheading">Notable Extra Coursework</h3>
+                <div class="chips">
+                    <span class="chip">Human-AI Interaction and Collaboration <span class="note">(National Taiwan
+                            University)</span></span>
+                    <span class="chip">Robot Perception and Learning <span class="note">(National Taiwan
+                            University)</span></span>
+                    <a class="chip" href="https://cw.fel.cvut.cz/wiki/courses/uir/lectures/start">AI in Robotics <span
+                            class="note">(CTU FEL)</span></a>
+                    <a class="chip" href="https://bilakniha.cvut.cz/en/predmet7600706.html">Machine Learning in
+                        Practice</a>
+                    <a class="chip" href="https://bilakniha.cvut.cz/en/predmet7580806.html">Personalized Machine
+                        Learning</a>
+                    <a class="chip" href="https://bilakniha.cvut.cz/en/predmet6445506.html">Enterprise Data
+                        Warehouses</a>
+                    <a class="chip" href="https://courses.fit.cvut.cz/BI-ORL/index.html">Operations Research</a>
+                    <a class="chip" href="https://bilakniha.cvut.cz/en/predmet6703906.html">Machine Vision &amp; Image
+                        Processing</a>
+                    <a class="chip" href="https://bilakniha.cvut.cz/en/predmet6071806.html">Efficient Programming in
+                        C++</a>
+                </div>
+            </section>
+
+            <section id="ai-skills">
+                <h2>LLM Engineering</h2>
+                <div class="ai-parts">
+                    <p class="ai-part"><strong>Agents &amp; tool calling:</strong> agents that act only through
+                        strict function tools, with step limits, validation in code, and a repair loop for invalid
+                        calls.</p>
+                    <p class="ai-part"><strong>RAG &amp; context engineering:</strong> embedding-based retrieval of
+                        long-term user memory, context builders, and prompt caching.</p>
+                    <p class="ai-part"><strong>Structured &amp; multimodal outputs:</strong> schema-validated JSON
+                        streamed to the UI; vision LLMs for reading photos and grading handwritten worksheets.</p>
+                    <p class="ai-part"><strong>Evaluation &amp; safety:</strong> scenario-based evals, moderation,
+                        prompt-injection defenses, and child-safe prompt design.</p>
+                    <p class="ai-part"><strong>Working with AI:</strong> Claude Code under explicit rules: AI
+                        proposes, I decide; every claim is verified or labelled.</p>
+                </div>
+            </section>
+
+            <section id="publications">
+                <h2>Publications &amp; Awards</h2>
+                <div class="item">
+                    <strong><a href="https://doi.org/10.1007/978-3-031-85703-4_23">Kernel Estimates of Pedestrian
+                            Density Applied in Simulation of Recreational Pedestrian Movement</a></strong>
+                    <span>T. Novotný, J. Vacková, P. Hrabák · Parallel Processing and Applied Mathematics (PPAM 2024),
+                        Lecture Notes in Computer Science, Springer, 2025</span>
+                    <span><strong>Research Summer Award</strong> (FIT CTU, 2024) for publishing this peer-reviewed
+                        research.</span>
+                </div>
+            </section>
+
+            <section id="community">
+                <h2>Conferences &amp; Community</h2>
+                <p class="activity-list">
+                    <span class="label">Conferences:</span>
+                    <span>PPAM 2024</span>
+                    <span class="separator" aria-hidden="true">&bull;</span>
+                    <span>SVOČ 2024</span>
+                    <span class="separator" aria-hidden="true">&bull;</span>
+                    <span>Synapse 2025</span>
+                </p>
+                <p class="activity-list">
+                    <span class="label">Regularly attend:</span>
+                    <span>MSD meetups</span>
+                    <span class="separator" aria-hidden="true">&bull;</span>
+                    <span>prg.ai industry talks</span>
+                </p>
+            </section>
+
+            <section id="hobbies">
+                <h2>Hobbies</h2>
+                <p>Team sports · Traveling · Cuban Salsa · Piano</p>
+            </section>
+
+            <section id="other-work" class="collapsible" data-nav-title="Other Work Experience">
+                <details>
+                    <summary>Other Work Experience</summary>
+                    <div class="item">
+                        <strong>IT Technician, SP-IT Limited</strong>
+                        <div class="meta">Dec 2021 – Sep 2022 · Prague</div>
+                        <span>Diagnosed hardware and software issues, performed repairs, preventive maintenance, and
+                            network maintenance.</span>
+                    </div>
+                    <div class="item">
+                        <strong>Technical Support Operator, Starnet</strong>
+                        <div class="meta">Apr 2018 – Feb 2021 · České Budějovice</div>
+                        <span>Resolved customer connectivity issues, diagnosed network faults, and coordinated
+                            technical escalations.</span>
+                    </div>
+                    <div class="item">
+                        <strong>Seasonal &amp; Student Work</strong>
+                        <div class="meta">2017 – 2021 · South Bohemia</div>
+                        <span>Self-funded my undergraduate studies through logistics and service jobs (Česká pošta
+                            parcel delivery, Prorozvoz, Achilles manufacturing).</span>
+                    </div>
+                </details>
+            </section>
+
+            <section id="teaching" class="collapsible" data-nav-title="Tutoring">
+                <details>
+                    <summary>Tutoring</summary>
+                    <div class="item">
+                        <strong>Math Tutor, Populo</strong>
+                        <div class="meta">Sep 2022 – Dec 2023 · Prague</div>
+                        <span>Guided 7 students (ages 12–20) through mathematics topics.</span>
+                    </div>
+                    <div class="item">
+                        <strong>Math Tutor, Private Tutoring</strong>
+                        <div class="meta">Dec 2020 – Jun 2021 · České Budějovice</div>
+                        <span>Supported 4 students preparing for exams and competitions.</span>
+                    </div>
+                    <div class="item">
+                        <strong>Volunteer Math Tutor</strong>
+                        <div class="meta">Sep 2020 · České Budějovice</div>
+                        <span>Created tailored learning plans for a 15-year-old student with autism and ADHD.</span>
+                    </div>
+                </details>
+            </section>
+
+            <section id="volunteering" class="collapsible" data-nav-title="Volunteering">
+                <details>
+                    <summary>Volunteering</summary>
+                    <div class="item">
+                        <strong>Caregiver, COVID-19 Unit, Karlovy Vary Regional Hospital (KKN)</strong>
+                        <div class="meta">Feb 2021 · Karlovy Vary</div>
+                    </div>
+                    <div class="item">
+                        <strong>Website Consultant, Municipal Office</strong>
+                        <div class="meta">Feb 2020 – Aug 2020 · Týn nad Vltavou</div>
+                    </div>
+                    <div class="item">
+                        <strong>Volunteer Organiser, Minecraft Cup</strong>
+                        <div class="meta">2018 – 2021 · Prague</div>
+                    </div>
+                </details>
+            </section>
+        </div>
+    </main>
+
+    <script src="../js/resume.js"></script>
+</body>
+
+</html>
